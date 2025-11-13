@@ -3,7 +3,7 @@ section header {
     padding-block: 12px 24px;
     font: var(--text-span);
 
-     a {
+    a {
         justify-self: end;
         align-items: center;
         gap: 8px;
@@ -66,8 +66,6 @@ section header {
 }
 
 #weekly {
-    
-
 
     &>div {
         grid-template-columns: repeat(4, 292px);
@@ -75,9 +73,9 @@ section header {
     img {
         height: 160px;
     }
-
     figure {
         position: relative;
+
         .content-tag {
             position: absolute;
             top: 8px;
@@ -88,6 +86,5 @@ section header {
             margin-top: 8px;
             font-weight: 800;
         }
-        
     }
 }
